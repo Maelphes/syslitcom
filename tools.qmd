@@ -54,6 +54,8 @@ programs which provide an [API](https://en.wikipedia.org/wiki/API) to the
 about the E-utilifies is available in the official 
 [E-utilities Help](https://www.ncbi.nlm.nih.gov/books/NBK25501/).
 
+
+
 ### E-utilities via URL
 These programs are server-based and can be deployed using different URLs.
 These URLs to query Entrez are composed of the base URL 
@@ -115,6 +117,21 @@ For more on this, see
 - [NCBI Hackathon: EDirect Cookbook](https://github.com/NCBI-Hackathons/EDirectCookbook)
 - [cli4es - command line tools for expert searchers](https://github.com/knh11545/cli4es)
 :::
+
+
+## EQUATOR Network  {#sec-equator}
+
+Every scientific study should report all relevant information necessary to 
+understand and use the results and to make it most useful to the reader and
+for further research. 
+For this purpose reporting guidelines were conceived (such as [PRISMA](#sec-prisma) for 
+systematic reviews, STROBE for observational studies or CONSORT for randomized 
+controlled trials) to support the proper documentation of research.
+
+The **EQUATOR Network** collects internationally endorsed reporting guidelines 
+and curates this collection on [their website](https://www.equator-network.org) since 2007. Among its aims are the support of current and the development of future reporting guidelines. (@Simera2009)  
+
+The name *EQUATOR* is an acronym for **E**nhancing the **QUA**lity and **T**ransparency **O**f health **R**esearch.
 
 
 ## FINER {#sec-finer}
