@@ -1,7 +1,8 @@
 project:
   type: book
   output-dir: docs
-
+  resources:
+    - fonts/LICENSE-ubuntu.txt   # publish the licence with the fonts
 book:
   title: "SysLit Compendium"
   subtitle: "a candle in the dark"
@@ -36,7 +37,7 @@ bibliography: glossar.bib
 
 format:
   html:
-    theme: united
+    theme: [united, fonts.scss]  # was: theme: united
     link-external-newwindow: true
     linkcolor: "#5080AA"
     highlight-style: github

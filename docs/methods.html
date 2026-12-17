@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,10 +13,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -96,10 +99,10 @@ div.csl-indent {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-5c1318cf63eba56dbef7ba16bc7d56f5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-4025044f2401a00c6667f938102e08b1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06404e0c7c24fa735ce5960a075ee51f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -405,18 +408,18 @@ Figure&nbsp;4.3: co-citing citation searching retrieves publications which share
 </div>
 <div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1"></a>hypertension<span class="op">/</span></span>
-<span id="cb1-2"><a href="#cb1-2"></a>(hypertension <span class="kw">or</span> high blood pressure).ti,ab.</span>
-<span id="cb1-3"><a href="#cb1-3"></a><span class="dv">1</span> <span class="kw">or</span> <span class="dv">2</span></span>
-<span id="cb1-4"><a href="#cb1-4"></a>exp patient attitude<span class="op">/</span></span>
-<span id="cb1-5"><a href="#cb1-5"></a><span class="op">*</span>patient satisfaction<span class="op">/</span></span>
-<span id="cb1-6"><a href="#cb1-6"></a>(choice$ <span class="kw">or</span> empower$).ti.</span>
-<span id="cb1-7"><a href="#cb1-7"></a><span class="kw">or</span><span class="op">/</span><span class="dv">4</span><span class="op">-</span><span class="dv">6</span></span>
-<span id="cb1-8"><a href="#cb1-8"></a>interview$.mp.</span>
-<span id="cb1-9"><a href="#cb1-9"></a>experience$.mp.</span>
-<span id="cb1-10"><a href="#cb1-10"></a>qualitative.tw.</span>
-<span id="cb1-11"><a href="#cb1-11"></a><span class="kw">or</span><span class="op">/</span><span class="dv">8</span><span class="op">-</span><span class="dv">10</span></span>
-<span id="cb1-12"><a href="#cb1-12"></a><span class="dv">3</span> <span class="kw">and</span> <span class="dv">7</span> <span class="kw">and</span> <span class="dv">11</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-label="1"></a>hypertension<span class="op">/</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-label="2"></a>(hypertension <span class="kw">or</span> high blood pressure).ti,ab.</span>
+<span id="cb1-3"><a href="#cb1-3" aria-label="3"></a><span class="dv">1</span> <span class="kw">or</span> <span class="dv">2</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-label="4"></a>exp patient attitude<span class="op">/</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-label="5"></a><span class="op">*</span>patient satisfaction<span class="op">/</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-label="6"></a>(choice$ <span class="kw">or</span> empower$).ti.</span>
+<span id="cb1-7"><a href="#cb1-7" aria-label="7"></a><span class="kw">or</span><span class="op">/</span><span class="dv">4</span><span class="op">-</span><span class="dv">6</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-label="8"></a>interview$.mp.</span>
+<span id="cb1-9"><a href="#cb1-9" aria-label="9"></a>experience$.mp.</span>
+<span id="cb1-10"><a href="#cb1-10" aria-label="10"></a>qualitative.tw.</span>
+<span id="cb1-11"><a href="#cb1-11" aria-label="11"></a><span class="kw">or</span><span class="op">/</span><span class="dv">8</span><span class="op">-</span><span class="dv">10</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-label="12"></a><span class="dv">3</span> <span class="kw">and</span> <span class="dv">7</span> <span class="kw">and</span> <span class="dv">11</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>A short qualitative research filter was added in lines 8 to 11, which is combined with the other parts of the search strategy in line 12.</p>
 </div>
 </div>
@@ -708,14 +711,14 @@ Figure&nbsp;4.4: Boolean Operators
 </div>
 <p>The Boolean operators <code>AND</code> and <code>OR</code> possess similar properties as the multiplication and addition. (<span class="citation" data-cites="ORegan2012">O’Regan (<a href="references.html#ref-ORegan2012" role="doc-biblioref">2012</a>)</span>)</p>
 <div class="callout-info" title="Properties of the Boolean Operators">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="annotated-cell-2"><pre class="sourceCode numberSource tex code-annotation-code number-lines code-with-copy code-annotated"><code class="sourceCode latex"><a class="code-annotation-anchor" data-target-cell="annotated-cell-2" data-target-annotation="1" onclick="event.preventDefault();">1</a><span id="annotated-cell-2-1" class="code-annotation-target"><a href="#annotated-cell-2-1"></a> (a OR b) = (b OR a)</span>
-<span id="annotated-cell-2-2"><a href="#annotated-cell-2-2"></a> (a AND b) = (b AND a)</span>
-<span id="annotated-cell-2-3"><a href="#annotated-cell-2-3"></a> ----</span>
-<a class="code-annotation-anchor" data-target-cell="annotated-cell-2" data-target-annotation="2" onclick="event.preventDefault();">2</a><span id="annotated-cell-2-4" class="code-annotation-target"><a href="#annotated-cell-2-4"></a> (a OR b) OR c = a OR (b OR c)</span>
-<span id="annotated-cell-2-5"><a href="#annotated-cell-2-5"></a> (a AND b) AND c = a AND (b AND c)</span>
-<span id="annotated-cell-2-6"><a href="#annotated-cell-2-6"></a> ----</span>
-<a class="code-annotation-anchor" data-target-cell="annotated-cell-2" data-target-annotation="3" onclick="event.preventDefault();">3</a><span id="annotated-cell-2-7" class="code-annotation-target"><a href="#annotated-cell-2-7"></a> a AND (b OR c) = (a AND b) OR (a AND c)</span>
-<span id="annotated-cell-2-8"><a href="#annotated-cell-2-8"></a> a OR (b AND c) = (a OR b) AND (a OR c)</span><div class="code-annotation-gutter-bg"></div><div class="code-annotation-gutter"></div></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="annotated-cell-2"><pre class="sourceCode numberSource tex code-annotation-code number-lines code-with-copy code-annotated"><code class="sourceCode latex"><a class="code-annotation-anchor" data-target-cell="annotated-cell-2" data-target-annotation="1" onclick="event.preventDefault();">1</a><span id="annotated-cell-2-1" class="code-annotation-target"><a href="#annotated-cell-2-1" aria-label="1"></a> (a OR b) = (b OR a)</span>
+<span id="annotated-cell-2-2"><a href="#annotated-cell-2-2" aria-label="2"></a> (a AND b) = (b AND a)</span>
+<span id="annotated-cell-2-3"><a href="#annotated-cell-2-3" aria-label="3"></a> ----</span>
+<a class="code-annotation-anchor" data-target-cell="annotated-cell-2" data-target-annotation="2" onclick="event.preventDefault();">2</a><span id="annotated-cell-2-4" class="code-annotation-target"><a href="#annotated-cell-2-4" aria-label="4"></a> (a OR b) OR c = a OR (b OR c)</span>
+<span id="annotated-cell-2-5"><a href="#annotated-cell-2-5" aria-label="5"></a> (a AND b) AND c = a AND (b AND c)</span>
+<span id="annotated-cell-2-6"><a href="#annotated-cell-2-6" aria-label="6"></a> ----</span>
+<a class="code-annotation-anchor" data-target-cell="annotated-cell-2" data-target-annotation="3" onclick="event.preventDefault();">3</a><span id="annotated-cell-2-7" class="code-annotation-target"><a href="#annotated-cell-2-7" aria-label="7"></a> a AND (b OR c) = (a AND b) OR (a AND c)</span>
+<span id="annotated-cell-2-8"><a href="#annotated-cell-2-8" aria-label="8"></a> a OR (b AND c) = (a OR b) AND (a OR c)</span><div class="code-annotation-gutter-bg"></div><div class="code-annotation-gutter"></div></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <dl class="code-annotation-container-grid">
 <dt data-target-cell="annotated-cell-2" data-target-annotation="1">1</dt>
 <dd>
@@ -921,12 +924,12 @@ Figure&nbsp;4.4: Boolean Operators
 </div>
 <div class="callout-body-container callout-body">
 <p><strong>Single-line <a href="https://pubmed.ncbi.nlm.nih.gov/?term=%28%22analgesics%22%5BMH%5D+OR+%22analgesic%2A%22%5BTIAB%5D+OR+%22analgesic%2A%22%5BPA%5D+OR+%22anodynes%22%5BTIAB%5D+OR+%22antinociceptive%2A%22%5BTIAB%5D%29+AND+%22pain+management%22%5BMAJR%5D">PubMed Search strategy</a></strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1"></a><span class="co">"analgesics"</span>[MH] OR <span class="st">"analgesic*"</span>[TIAB] OR <span class="st">"analgesic*"</span>[PA] OR <span class="st">"anodynes"</span>[TIAB] OR <span class="st">"antinociceptive*"</span>[TIAB]) AND <span class="st">"pain management"</span>[MAJR]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-label="1"></a><span class="co">"analgesics"</span>[MH] OR <span class="st">"analgesic*"</span>[TIAB] OR <span class="st">"analgesic*"</span>[PA] OR <span class="st">"anodynes"</span>[TIAB] OR <span class="st">"antinociceptive*"</span>[TIAB]) AND <span class="st">"pain management"</span>[MAJR]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>Multi-line search strategy for Ovid MEDLINE</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1"></a>exp analgesics<span class="op">/</span></span>
-<span id="cb3-2"><a href="#cb3-2"></a>(analge<span class="co">#ic? or anodyne? or antinoceptive?).ti,ab,kw.</span></span>
-<span id="cb3-3"><a href="#cb3-3"></a><span class="op">*</span>pain management<span class="op">/</span></span>
-<span id="cb3-4"><a href="#cb3-4"></a>(<span class="dv">1</span> <span class="kw">or</span> <span class="dv">2</span>) <span class="kw">and</span> <span class="dv">3</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-label="1"></a>exp analgesics<span class="op">/</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-label="2"></a>(analge<span class="co">#ic? or anodyne? or antinoceptive?).ti,ab,kw.</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-label="3"></a><span class="op">*</span>pain management<span class="op">/</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-label="4"></a>(<span class="dv">1</span> <span class="kw">or</span> <span class="dv">2</span>) <span class="kw">and</span> <span class="dv">3</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled" title="Testing your search strategy">
@@ -940,11 +943,11 @@ Figure&nbsp;4.4: Boolean Operators
 </div>
 <div class="callout-body-container callout-body">
 <p>You can use <a href="technicalterms.html#sec-seedpaper">seed papers</a> to test whether your search strategy picks them up. In the first step you search for the seed papers using their unique identifiers such as <a href="technicalterms.html#sec-pmid-pmcid">PMID or PMCID</a> or <a href="technicalterms.html#sec-doi">DOI</a>. Second, you connect the found seed papers with the rest of your search strategy using the <a href="#sec-boolean">Boolean operator</a> <code>AND</code> as shown below – if the search results for lines 4 and 5 are the same, all the seed papers were retrieved by the search strategy.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1"></a>hypertension<span class="op">/</span> <span class="kw">or</span> antihypertensive agents<span class="op">/</span></span>
-<span id="cb4-2"><a href="#cb4-2"></a>deprescriptions<span class="op">/</span></span>
-<span id="cb4-3"><a href="#cb4-3"></a><span class="dv">1</span> <span class="kw">and</span> <span class="dv">2</span></span>
-<span id="cb4-4"><a href="#cb4-4"></a>(<span class="st">"39209778"</span> <span class="kw">or</span> <span class="st">"39094592"</span> <span class="kw">or</span> <span class="st">"28437544"</span> <span class="kw">or</span> <span class="st">"26591140"</span> <span class="kw">or</span> <span class="st">"29678989"</span>).ui.</span>
-<span id="cb4-5"><a href="#cb4-5"></a><span class="dv">3</span> <span class="kw">and</span> <span class="dv">4</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-label="1"></a>hypertension<span class="op">/</span> <span class="kw">or</span> antihypertensive agents<span class="op">/</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-label="2"></a>deprescriptions<span class="op">/</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-label="3"></a><span class="dv">1</span> <span class="kw">and</span> <span class="dv">2</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-label="4"></a>(<span class="st">"39209778"</span> <span class="kw">or</span> <span class="st">"39094592"</span> <span class="kw">or</span> <span class="st">"28437544"</span> <span class="kw">or</span> <span class="st">"26591140"</span> <span class="kw">or</span> <span class="st">"29678989"</span>).ui.</span>
+<span id="cb4-5"><a href="#cb4-5" aria-label="5"></a><span class="dv">3</span> <span class="kw">and</span> <span class="dv">4</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </section>
