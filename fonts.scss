@@ -20,3 +20,19 @@ $web-font-path: false;
   font-display: swap;
   src: url("fonts/ubuntu-latin-700-normal.woff2") format("woff2");
 }
+
+// Math font for the MathML formulas.
+@font-face {
+  font-family: "STIX Two Math";
+  font-display: swap;
+  src: url("fonts/stix-two-math.woff2") format("woff2");
+}
+
+math {
+  font-family: "STIX Two Math", math;
+}
+
+math[display="block"] {
+  font-size: 1.15em;
+  margin: 1em 0;
+}

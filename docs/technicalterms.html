@@ -102,7 +102,7 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-5c1318cf63eba56dbef7ba16bc7d56f5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06404e0c7c24fa735ce5960a075ee51f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-add90f83f012d8036c40c739950e0b66.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -130,35 +130,6 @@ div.csl-indent {
   }
 }</script>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 </head>
 
@@ -522,31 +493,31 @@ Table&nbsp;2.1: Truth table
 <section id="sec-accuracy" class="level3" data-number="2.8.1">
 <h3 data-number="2.8.1" class="anchored" data-anchor-id="sec-accuracy"><span class="header-section-number">2.8.1</span> accuracy</h3>
 <p><strong>Accuracy</strong>, also called <strong>fraction correct (FC)</strong>, is a statistical measure of how well a binary classifier correctly (“true”) identifies a condition (“positive or negative”). It is defined as the ratio of all true classifications (true positives and true negatives) to the total number of classifications. (<span class="citation" data-cites="Haynes2004">Haynes and Wilczynski (<a href="references.html#ref-Haynes2004" role="doc-biblioref">2004</a>)</span>, <span class="citation" data-cites="Lefebvre2017">Lefebvre et al. (<a href="references.html#ref-Lefebvre2017" role="doc-biblioref">2017</a>)</span>, <span class="citation" data-cites="Fawcett2006">Fawcett (<a href="references.html#ref-Fawcett2006" role="doc-biblioref">2006</a>)</span>)</p>
-<p>It can be calculated according to the following equation: <span class="math display">\[
+<p>It can be calculated according to the following equation: <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">accuracy</mtext><mo>=</mo><mstyle displaystyle="false"><mfrac><mrow><mi>t</mi><mi>p</mi><mo>+</mo><mi>t</mi><mi>n</mi></mrow><mrow><mi>t</mi><mi>p</mi><mo>+</mo><mi>f</mi><mi>p</mi><mo>+</mo><mi>f</mi><mi>n</mi><mo>+</mo><mi>t</mi><mi>n</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">
 \text{accuracy} = \tfrac{tp + tn}{tp + fp + fn + tn}
-\]</span></p>
+</annotation></semantics></math></p>
 </section>
 <section id="sec-precision" class="level3" data-number="2.8.2">
 <h3 data-number="2.8.2" class="anchored" data-anchor-id="sec-precision"><span class="header-section-number">2.8.2</span> precision</h3>
 <p><strong>Precision</strong>, also called <strong>positive predictive value (PPV)</strong>, is a performance metric for the retrieval of information. It is the fraction of all relevant records among all retrieved records, which can be written as:</p>
-<p><span class="math display">\[
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">precision</mtext><mo>=</mo><mstyle displaystyle="false"><mfrac><mrow><mi>t</mi><mi>p</mi></mrow><mrow><mi>t</mi><mi>p</mi><mo>+</mo><mi>f</mi><mi>p</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">
 \text{precision} = \tfrac{tp}{tp + fp}
-\]</span></p>
+</annotation></semantics></math></p>
 <p>A high-precision search tries to retrieve as few non-relevant records as possible, usually missing out on relevant records.</p>
 </section>
 <section id="sec-nnr" class="level3" data-number="2.8.3">
 <h3 data-number="2.8.3" class="anchored" data-anchor-id="sec-nnr"><span class="header-section-number">2.8.3</span> NNR</h3>
 <p>The <strong>Number Needed to Read (NNR)</strong> is another common metric, defined as the number of records necessary to screen to find a relevant record. The NNR is simply the inverse of the precision:</p>
-<p><span class="math display">\[
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">NNR</mtext><mo>=</mo><mstyle displaystyle="false"><mfrac><mrow><mi>t</mi><mi>p</mi><mo>+</mo><mi>f</mi><mi>p</mi></mrow><mrow><mi>t</mi><mi>p</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="false"><mfrac><mn>1</mn><mtext mathvariant="normal">precision</mtext></mfrac></mstyle></mrow><annotation encoding="application/x-tex">
 \text{NNR} = \tfrac{tp + fp}{tp} = \tfrac{1}{\text{precision}}
-\]</span></p>
+</annotation></semantics></math></p>
 </section>
 <section id="sec-sensitivity" class="level3" data-number="2.8.4">
 <h3 data-number="2.8.4" class="anchored" data-anchor-id="sec-sensitivity"><span class="header-section-number">2.8.4</span> sensitivity</h3>
 <p><strong>Sensitivity</strong>, also called <strong>true positive rate (TPR)</strong>, <strong>recall</strong> or <strong>hit rate</strong>, is a performance metric for the retrieval of informaton, similar to the <em>precision</em>. It equals the probability with which relevant records are correctly identified. (See <span class="citation" data-cites="Haynes2004">Haynes and Wilczynski (<a href="references.html#ref-Haynes2004" role="doc-biblioref">2004</a>)</span>, <span class="citation" data-cites="Lefebvre2017">Lefebvre et al. (<a href="references.html#ref-Lefebvre2017" role="doc-biblioref">2017</a>)</span>).</p>
-<p>It is the ratio of all relevant retrieved records and the total of all relevant records: <span class="math display">\[
+<p>It is the ratio of all relevant retrieved records and the total of all relevant records: <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">sensitivity</mtext><mo>=</mo><mstyle displaystyle="false"><mfrac><mrow><mi>t</mi><mi>p</mi></mrow><mrow><mi>t</mi><mi>p</mi><mo>+</mo><mi>f</mi><mi>n</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">
 \text{sensitivity} = \tfrac{tp}{tp + fn}
-\]</span> The idea of a sensitive search is to retrieve as many relevant records as possible, which results in retrieving more non-relevant records in the process.</p>
+</annotation></semantics></math> The idea of a sensitive search is to retrieve as many relevant records as possible, which results in retrieving more non-relevant records in the process.</p>
 </section>
 </section>
 <section id="sec-csv" class="level2" data-number="2.9">

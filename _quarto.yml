@@ -3,6 +3,8 @@ project:
   output-dir: docs
   resources:
     - fonts/LICENSE-ubuntu.txt   # publish the licence with the fonts
+    - fonts/LICENSE-stix.txt   # publish the licence with the fonts
+    
 book:
   title: "SysLit Compendium"
   subtitle: "a candle in the dark"
@@ -38,6 +40,7 @@ bibliography: glossar.bib
 format:
   html:
     theme: [united, fonts.scss]  # was: theme: united
+    html-math-method: mathml
     link-external-newwindow: true
     linkcolor: "#5080AA"
     highlight-style: github
